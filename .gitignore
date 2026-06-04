@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# Build artifacts
+client/dist/
+server/dist/
+
+# Project specific
+server/cache/
+*.json.bak
+
+# DJI Video Data (User's private footage)
+DJI_*/
+*.MP4
+*.mp4
+*.LRF
+*.lrf
+*.json
+!package.json
+!tsconfig.json
+!server/package.json
+!client/package.json
+
+# OS specific
+.DS_Store
+Thumbs.db
